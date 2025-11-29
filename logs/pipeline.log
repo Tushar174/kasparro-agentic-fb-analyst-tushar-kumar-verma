@@ -1,0 +1,5 @@
+2025-11-29 02:53:57,192 - pipeline - INFO - Starting pipeline for query: Analyze ROAS drop
+2025-11-29 02:53:57,302 - pipeline - INFO - Plan: {'original_query': 'Analyze ROAS drop', 'steps': [{'id': 'load_and_summarize', 'agent': 'data_agent', 'description': 'Load CSV and compute summary stats'}, {'id': 'generate_hypotheses', 'agent': 'insight_agent', 'description': 'Generate ROAS change hypotheses'}, {'id': 'evaluate_hypotheses', 'agent': 'evaluator_agent', 'description': 'Quantitatively validate hypotheses'}, {'id': 'generate_creatives', 'agent': 'creative_agent', 'description': 'Propose creatives for low-CTR campaigns'}], 'meta': {'version': '1.0', 'strategy': 'roas_focused_analysis'}}
+2025-11-29 02:53:57,302 - pipeline - INFO - Generated 1 hypotheses
+2025-11-29 02:53:57,317 - pipeline - INFO - Evaluation complete
+2025-11-29 02:53:57,359 - pipeline - INFO - Generated creative improvements for 219 segments

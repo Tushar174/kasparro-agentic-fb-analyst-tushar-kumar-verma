@@ -1,0 +1,1076 @@
+[
+  {
+    "id": "H1",
+    "driver_type": "creative_underperformance",
+    "description": "High-spend campaigns have ROAS below account average, suggesting creative underperformance or misaligned targeting.",
+    "segments": [
+      {
+        "campaign_name": " OMEN COTTON CLASSICS",
+        "roas": 0.3223102828349328,
+        "spend": 394.93
+      },
+      {
+        "campaign_name": " en Premium Modal",
+        "roas": 4.660054213898472,
+        "spend": 730.44
+      },
+      {
+        "campaign_name": " omen Summer Invisible",
+        "roas": 1.7669250645994832,
+        "spend": 406.35
+      },
+      {
+        "campaign_name": "-EN Signature Soft",
+        "roas": 3.8130007347024453,
+        "spend": 285.83
+      },
+      {
+        "campaign_name": "M-n Bold Colors Drop",
+        "roas": 0.7065712286744525,
+        "spend": 929.05
+      },
+      {
+        "campaign_name": "ME  Signature Soft",
+        "roas": 1.8130842788838935,
+        "spend": 560.52
+      },
+      {
+        "campaign_name": "ME- PREMIUM MODAL",
+        "roas": 1.4332770840364495,
+        "spend": 444.45
+      },
+      {
+        "campaign_name": "MEN  Si-nature  Soft",
+        "roas": 0.9756932032885667,
+        "spend": 979.15
+      },
+      {
+        "campaign_name": "MEN  Signature  Soft",
+        "roas": 1.4910580549371073,
+        "spend": 28247.21
+      },
+      {
+        "campaign_name": "MEN  Signture  Soft",
+        "roas": 0.3251098570185809,
+        "spend": 448.31
+      },
+      {
+        "campaign_name": "MEN -ignature Soft",
+        "roas": 0.7942055644975856,
+        "spend": 1435.17
+      },
+      {
+        "campaign_name": "MEN BLD COLORS DROP",
+        "roas": 0.401488035391112,
+        "spend": 248.65
+      },
+      {
+        "campaign_name": "MEN BOL COLORS DROP",
+        "roas": 0.5543044139246052,
+        "spend": 388.09
+      },
+      {
+        "campaign_name": "MEN BOLD  OLORS DROP",
+        "roas": 0.40713089781242284,
+        "spend": 728.66
+      },
+      {
+        "campaign_name": "MEN BOLD COL RS DROP",
+        "roas": 0.2771732504267252,
+        "spend": 656.16
+      },
+      {
+        "campaign_name": "MEN BOLD COLORS DROP",
+        "roas": 1.6755976017413938,
+        "spend": 29930.05
+      },
+      {
+        "campaign_name": "MEN COMF RTMAX LAUNCH",
+        "roas": 3.7442369755647764,
+        "spend": 433.8
+      },
+      {
+        "campaign_name": "MEN COMFORTMA LAUNCH",
+        "roas": 0.22057604773622677,
+        "spend": 784.31
+      },
+      {
+        "campaign_name": "MEN PREMIUM MOD-L",
+        "roas": 0.33835339863904884,
+        "spend": 668.65
+      },
+      {
+        "campaign_name": "MEN SIGATURE SOFT",
+        "roas": 0.3626469472885855,
+        "spend": 263.7
+      },
+      {
+        "campaign_name": "MEN SIGNATUR  SOFT",
+        "roas": 1.6421717852876576,
+        "spend": 259.51
+      },
+      {
+        "campaign_name": "MEN SIGNATURE S-FT",
+        "roas": 1.4838620769688264,
+        "spend": 689.37
+      },
+      {
+        "campaign_name": "MEN SIGNATURE SOFT",
+        "roas": 1.6671914261986573,
+        "spend": 24347.66
+      },
+      {
+        "campaign_name": "MEN SIGNATURE SOT",
+        "roas": 0.0,
+        "spend": 375.57
+      },
+      {
+        "campaign_name": "MEN Si nature Soft",
+        "roas": 1.701647108723314,
+        "spend": 282.92
+      },
+      {
+        "campaign_name": "MEN Sigature Soft",
+        "roas": 1.5931789721178664,
+        "spend": 782.58
+      },
+      {
+        "campaign_name": "MEN Sign-ture Soft",
+        "roas": 2.6115707863704474,
+        "spend": 613.96
+      },
+      {
+        "campaign_name": "MEN Signa-ure Soft",
+        "roas": 0.8957200826889213,
+        "spend": 653.05
+      },
+      {
+        "campaign_name": "MEN Signatre Soft",
+        "roas": 2.965531686718724,
+        "spend": 596.78
+      },
+      {
+        "campaign_name": "MEN Signatu e Soft",
+        "roas": 0.4854525139664805,
+        "spend": 895.0
+      },
+      {
+        "campaign_name": "MEN Signatue Soft",
+        "roas": 0.9335083998249335,
+        "spend": 891.09
+      },
+      {
+        "campaign_name": "MEN Signature  oft",
+        "roas": 1.3867991390172199,
+        "spend": 761.92
+      },
+      {
+        "campaign_name": "MEN Signature Sft",
+        "roas": 1.514176825768533,
+        "spend": 435.57
+      },
+      {
+        "campaign_name": "MEN Signature Soft",
+        "roas": 1.5414375643359526,
+        "spend": 79640.54
+      },
+      {
+        "campaign_name": "MEN Signature Sot",
+        "roas": 0.9537101707569663,
+        "spend": 1245.63
+      },
+      {
+        "campaign_name": "MEN Signature-Soft",
+        "roas": 1.443551047336302,
+        "spend": 242.52
+      },
+      {
+        "campaign_name": "MEN Sinature Soft",
+        "roas": 1.8989499777834942,
+        "spend": 427.61
+      },
+      {
+        "campaign_name": "MEN | ATHLEISURECOOLING",
+        "roas": 0.0,
+        "spend": 1031.07
+      },
+      {
+        "campaign_name": "MEN-SIGNATURE SOFT",
+        "roas": 0.5861470922985204,
+        "spend": 1291.57
+      },
+      {
+        "campaign_name": "MEN_Si nature_Soft",
+        "roas": 2.393798449612403,
+        "spend": 354.75
+      },
+      {
+        "campaign_name": "MEN_Signatu e_Soft",
+        "roas": 2.062658457080768,
+        "spend": 635.03
+      },
+      {
+        "campaign_name": "MEN_Signature_S ft",
+        "roas": 0.33040873100791784,
+        "spend": 794.41
+      },
+      {
+        "campaign_name": "MEN_Signature_Soft",
+        "roas": 1.5586799710140502,
+        "spend": 19002.31
+      },
+      {
+        "campaign_name": "MEN| ATHLEISURE COOLING",
+        "roas": 3.147699916838097,
+        "spend": 456.94
+      },
+      {
+        "campaign_name": "Me   Premium  Modal",
+        "roas": 2.3341393611974106,
+        "spend": 653.41
+      },
+      {
+        "campaign_name": "Me- Premium Modal",
+        "roas": 1.658730974320328,
+        "spend": 875.79
+      },
+      {
+        "campaign_name": "Me-_Bold_Colors_Drop",
+        "roas": 0.4230124743995532,
+        "spend": 590.81
+      },
+      {
+        "campaign_name": "Men  Bold  Colors  Drop",
+        "roas": 1.8462417267751496,
+        "spend": 25200.27
+      },
+      {
+        "campaign_name": "Men  Bold  Coors  Drop",
+        "roas": 0.16723302322990363,
+        "spend": 359.02
+      },
+      {
+        "campaign_name": "Men  Co fortMax  Launch",
+        "roas": 3.4178918292791587,
+        "spend": 336.69
+      },
+      {
+        "campaign_name": "Men  Comf rtMax  Launch",
+        "roas": 3.6415386056971513,
+        "spend": 853.76
+      },
+      {
+        "campaign_name": "Men  ComfortMa-  Launch",
+        "roas": 3.167350206466474,
+        "spend": 711.98
+      },
+      {
+        "campaign_name": "Men  Premium  Modal",
+        "roas": 5.042596829924298,
+        "spend": 24709.82
+      },
+      {
+        "campaign_name": "Men  old  Colors  Drop",
+        "roas": 4.318529053230394,
+        "spend": 246.1
+      },
+      {
+        "campaign_name": "Men  |  Athleisure  Coling",
+        "roas": 1.362903757054083,
+        "spend": 455.41
+      },
+      {
+        "campaign_name": "Men -old Colors Drop",
+        "roas": 2.144072725046678,
+        "spend": 326.71
+      },
+      {
+        "campaign_name": "Men -remium Modal",
+        "roas": 1.350768517291639,
+        "spend": 301.88
+      },
+      {
+        "campaign_name": "Men B-ld Colors Drop",
+        "roas": 0.9135719298245614,
+        "spend": 356.25
+      },
+      {
+        "campaign_name": "Men Bol Colors Drop",
+        "roas": 1.421192243630606,
+        "spend": 486.31
+      },
+      {
+        "campaign_name": "Men Bold -olors Drop",
+        "roas": 2.171722079544666,
+        "spend": 288.14
+      },
+      {
+        "campaign_name": "Men Bold C-lors Drop",
+        "roas": 0.6239101057035487,
+        "spend": 1080.38
+      },
+      {
+        "campaign_name": "Men Bold Colo s Drop",
+        "roas": 3.742497438149612,
+        "spend": 478.17
+      },
+      {
+        "campaign_name": "Men Bold Colo-s Drop",
+        "roas": 4.760019083969466,
+        "spend": 314.4
+      },
+      {
+        "campaign_name": "Men Bold Color- Drop",
+        "roas": 0.3220789850624105,
+        "spend": 195.48
+      },
+      {
+        "campaign_name": "Men Bold Colors  rop",
+        "roas": 0.7411556177201147,
+        "spend": 829.34
+      },
+      {
+        "campaign_name": "Men Bold Colors Dr p",
+        "roas": 0.23506908217142491,
+        "spend": 316.29
+      },
+      {
+        "campaign_name": "Men Bold Colors Drop",
+        "roas": 1.7397462241697597,
+        "spend": 93111.31
+      },
+      {
+        "campaign_name": "Men BoldColors Drop",
+        "roas": 0.50751676817516,
+        "spend": 907.97
+      },
+      {
+        "campaign_name": "Men Comfo tMax Launch",
+        "roas": 5.713231325758128,
+        "spend": 685.57
+      },
+      {
+        "campaign_name": "Men ComfortMax L unch",
+        "roas": 5.526134159550619,
+        "spend": 793.98
+      },
+      {
+        "campaign_name": "Men ComfortMax Lau-ch",
+        "roas": 3.607713695459699,
+        "spend": 643.79
+      },
+      {
+        "campaign_name": "Men Comfortmax Launch",
+        "roas": 5.790347767442091,
+        "spend": 28202.18
+      },
+      {
+        "campaign_name": "Men Comfortmax Lunch",
+        "roas": 5.37995038595696,
+        "spend": 794.13
+      },
+      {
+        "campaign_name": "Men Pre ium Modal",
+        "roas": 4.502903060987506,
+        "spend": 215.29
+      },
+      {
+        "campaign_name": "Men Prem um Modal",
+        "roas": 0.333033303330333,
+        "spend": 477.73
+      },
+      {
+        "campaign_name": "Men Premiu- Modal",
+        "roas": 4.031911911911912,
+        "spend": 499.5
+      },
+      {
+        "campaign_name": "Men Premium -odal",
+        "roas": 1.5877917480918846,
+        "spend": 542.42
+      },
+      {
+        "campaign_name": "Men Premium M-dal",
+        "roas": 2.6538429511199935,
+        "spend": 840.63
+      },
+      {
+        "campaign_name": "Men Premium Mod-l",
+        "roas": 2.714872722043022,
+        "spend": 486.73
+      },
+      {
+        "campaign_name": "Men Premium Modal",
+        "roas": 5.234840668458404,
+        "spend": 100371.84
+      },
+      {
+        "campaign_name": "Men Sig-ature Soft",
+        "roas": 5.34559526084464,
+        "spend": 104.66
+      },
+      {
+        "campaign_name": "Men Sigature Soft",
+        "roas": 3.896432299079609,
+        "spend": 210.78
+      },
+      {
+        "campaign_name": "Men Signature Soft",
+        "roas": 1.5882615977890735,
+        "spend": 20574.18
+      },
+      {
+        "campaign_name": "Men remium Modal",
+        "roas": 2.6077011131286016,
+        "spend": 506.68
+      },
+      {
+        "campaign_name": "Men-Athleisure Cooli-g",
+        "roas": 0.0,
+        "spend": 536.26
+      },
+      {
+        "campaign_name": "Men-Bold Colors Drop",
+        "roas": 0.8733139105923304,
+        "spend": 1057.18
+      },
+      {
+        "campaign_name": "Men-Comfortmax Launch",
+        "roas": 2.740031157314479,
+        "spend": 667.58
+      },
+      {
+        "campaign_name": "Men-thleisure Cooling",
+        "roas": 5.498921982662814,
+        "spend": 899.8
+      },
+      {
+        "campaign_name": "MenComfortmax Launch",
+        "roas": 3.142770922024034,
+        "spend": 927.85
+      },
+      {
+        "campaign_name": "Men_Bold_Colors_Drop",
+        "roas": 1.712607342292215,
+        "spend": 23921.14
+      },
+      {
+        "campaign_name": "Men_Co fortMax_Launch",
+        "roas": 3.1887421531088016,
+        "spend": 383.91
+      },
+      {
+        "campaign_name": "Men_Premium_Modal",
+        "roas": 5.012930078774236,
+        "spend": 22550.52
+      },
+      {
+        "campaign_name": "W MEN FIT & LIFT",
+        "roas": 3.4294308484378306,
+        "spend": 1417.9
+      },
+      {
+        "campaign_name": "W men Summer Invisible",
+        "roas": 1.0644824562624393,
+        "spend": 718.49
+      },
+      {
+        "campaign_name": "W-men  |  Studio  Sports",
+        "roas": 5.622335456475583,
+        "spend": 706.5
+      },
+      {
+        "campaign_name": "W-men Fit & Lift",
+        "roas": 4.757378383879503,
+        "spend": 245.65
+      },
+      {
+        "campaign_name": "WOEN  Cotton  Classics",
+        "roas": 2.6739841624117164,
+        "spend": 654.14
+      },
+      {
+        "campaign_name": "WOEN FIT & LIFT",
+        "roas": 1.1849070100143062,
+        "spend": 503.28
+      },
+      {
+        "campaign_name": "WOM N FIT & LIFT",
+        "roas": 0.7235067324481735,
+        "spend": 853.33
+      },
+      {
+        "campaign_name": "WOME SEAMLESS EVERYDAY",
+        "roas": 1.4331345688960515,
+        "spend": 310.25
+      },
+      {
+        "campaign_name": "WOMEN  Cotton  Cla-sics",
+        "roas": 2.999850735129487,
+        "spend": 535.96
+      },
+      {
+        "campaign_name": "WOMEN  Seamles   Everyday",
+        "roas": 4.515565161339248,
+        "spend": 263.73
+      },
+      {
+        "campaign_name": "WOMEN  Seamless  Eve yday",
+        "roas": 5.775744934961531,
+        "spend": 1155.47
+      },
+      {
+        "campaign_name": "WOMEN  Seamless  Everyday",
+        "roas": 5.386625928535274,
+        "spend": 23391.68
+      },
+      {
+        "campaign_name": "WOMEN  Seamless- Everyday",
+        "roas": 5.15043327935577,
+        "spend": 913.96
+      },
+      {
+        "campaign_name": "WOMEN COTTON CLASSIS",
+        "roas": 4.690904717434983,
+        "spend": 706.74
+      },
+      {
+        "campaign_name": "WOMEN Cot-on Classics",
+        "roas": 4.667916602731318,
+        "spend": 1042.72
+      },
+      {
+        "campaign_name": "WOMEN Cotton Cla-sics",
+        "roas": 1.6405684286748732,
+        "spend": 220.96
+      },
+      {
+        "campaign_name": "WOMEN Cotton Classis",
+        "roas": 0.908574882400862,
+        "spend": 761.06
+      },
+      {
+        "campaign_name": "WOMEN FIT  LIFT",
+        "roas": 1.06088829453603,
+        "spend": 844.99
+      },
+      {
+        "campaign_name": "WOMEN FIT & -IFT",
+        "roas": 1.990834860856524,
+        "spend": 780.13
+      },
+      {
+        "campaign_name": "WOMEN FIT & LIFT",
+        "roas": 3.8271693490619234,
+        "spend": 31494.24
+      },
+      {
+        "campaign_name": "WOMEN SEAM ESS EVERYDAY",
+        "roas": 3.324886768280996,
+        "spend": 991.33
+      },
+      {
+        "campaign_name": "WOMEN SEAMLESS EVE YDAY",
+        "roas": 2.964709642074507,
+        "spend": 219.04
+      },
+      {
+        "campaign_name": "WOMEN SUMMER INVISIBE",
+        "roas": 1.04115548739832,
+        "spend": 599.92
+      },
+      {
+        "campaign_name": "WOMEN SUMMER INVISIBLE",
+        "roas": 4.400213291140468,
+        "spend": 25786.35
+      },
+      {
+        "campaign_name": "WOMEN SUMMER INVSIBLE",
+        "roas": 0.4359409321241382,
+        "spend": 459.81
+      },
+      {
+        "campaign_name": "WOMEN Semless Everyday",
+        "roas": 3.260679594121258,
+        "spend": 276.93
+      },
+      {
+        "campaign_name": "WOMEN eamless Everyday",
+        "roas": 2.162099437650629,
+        "spend": 112.03
+      },
+      {
+        "campaign_name": "WOMEN_Cot-on_Classics",
+        "roas": 3.270009151795,
+        "spend": 961.56
+      },
+      {
+        "campaign_name": "WOMEN_Seamless_Everyday",
+        "roas": 3.6425996764975124,
+        "spend": 28172.89
+      },
+      {
+        "campaign_name": "Wmen | Studio Sports",
+        "roas": 1.9459186875252141,
+        "spend": 446.18
+      },
+      {
+        "campaign_name": "Wmen_Fit_&_Lift",
+        "roas": 2.5993589743589745,
+        "spend": 318.24
+      },
+      {
+        "campaign_name": "Wo en  Fit  &  Lift",
+        "roas": 2.793066185069501,
+        "spend": 675.53
+      },
+      {
+        "campaign_name": "Wo en Fit & Lift",
+        "roas": 2.927200627376707,
+        "spend": 675.83
+      },
+      {
+        "campaign_name": "Woen Fit and Lift",
+        "roas": 3.1540098983555955,
+        "spend": 563.73
+      },
+      {
+        "campaign_name": "Wom n  Fit  &  Lift",
+        "roas": 2.7498510803444107,
+        "spend": 553.99
+      },
+      {
+        "campaign_name": "Wom-n Cotton Classics",
+        "roas": 2.3520208439247585,
+        "spend": 786.8
+      },
+      {
+        "campaign_name": "Wom-n Fit & Lift",
+        "roas": 0.5248963730569949,
+        "spend": 772.0
+      },
+      {
+        "campaign_name": "Wome  Fit and Lift",
+        "roas": 2.906108386616177,
+        "spend": 644.36
+      },
+      {
+        "campaign_name": "Women  -it  &  Lift",
+        "roas": 2.1355384049981625,
+        "spend": 408.15
+      },
+      {
+        "campaign_name": "Women  Fit  &  Lft",
+        "roas": 2.1246628627190547,
+        "spend": 737.83
+      },
+      {
+        "campaign_name": "Women  Fit  &  Lift",
+        "roas": 3.3369617408148136,
+        "spend": 29240.56
+      },
+      {
+        "campaign_name": "Women -it & Lift",
+        "roas": 3.4250285844957697,
+        "spend": 874.6
+      },
+      {
+        "campaign_name": "Women C-tton Classics",
+        "roas": 0.8345030131970401,
+        "spend": 524.36
+      },
+      {
+        "campaign_name": "Women Co-ton Classics",
+        "roas": 2.3012380471558074,
+        "spend": 1327.09
+      },
+      {
+        "campaign_name": "Women Cottn Classics",
+        "roas": 5.4016696452615856,
+        "spend": 408.47
+      },
+      {
+        "campaign_name": "Women Cotton Clas ics",
+        "roas": 0.0,
+        "spend": 415.23
+      },
+      {
+        "campaign_name": "Women Cotton Classis",
+        "roas": 4.899033577326839,
+        "spend": 767.78
+      },
+      {
+        "campaign_name": "Women F t & Lift",
+        "roas": 1.7589450479296964,
+        "spend": 1002.51
+      },
+      {
+        "campaign_name": "Women Fi  & Lift",
+        "roas": 0.0,
+        "spend": 688.41
+      },
+      {
+        "campaign_name": "Women Fit  Lift",
+        "roas": 2.518739054290718,
+        "spend": 256.95
+      },
+      {
+        "campaign_name": "Women Fit & Lift",
+        "roas": 3.3942567297304502,
+        "spend": 69376.85
+      },
+      {
+        "campaign_name": "Women Fit & ift",
+        "roas": 0.2809194814056636,
+        "spend": 703.44
+      },
+      {
+        "campaign_name": "Women Fit and Lift",
+        "roas": 3.9561368748316785,
+        "spend": 21424.83
+      },
+      {
+        "campaign_name": "Women Fit& Lift",
+        "roas": 4.251646641574986,
+        "spend": 552.64
+      },
+      {
+        "campaign_name": "Women Se mless Everyday",
+        "roas": 3.5976290722326736,
+        "spend": 669.78
+      },
+      {
+        "campaign_name": "Women Seamless Everyday",
+        "roas": 5.441691767440187,
+        "spend": 23621.45
+      },
+      {
+        "campaign_name": "Women Semless Everyday",
+        "roas": 3.3015345211080906,
+        "spend": 445.09
+      },
+      {
+        "campaign_name": "Women Summ-r Invisible",
+        "roas": 0.5529200717560294,
+        "spend": 401.36
+      },
+      {
+        "campaign_name": "Women Summer In-isible",
+        "roas": 2.1486358330901663,
+        "spend": 274.16
+      },
+      {
+        "campaign_name": "Women Summer Invisible",
+        "roas": 3.4305436431722307,
+        "spend": 22805.4
+      },
+      {
+        "campaign_name": "Women it & Lift",
+        "roas": 5.568309993029593,
+        "spend": 315.62
+      },
+      {
+        "campaign_name": "Women | Studi Sports",
+        "roas": 5.567499271066187,
+        "spend": 308.67
+      },
+      {
+        "campaign_name": "Women | Studio  ports",
+        "roas": 2.1038972144429957,
+        "spend": 467.77
+      },
+      {
+        "campaign_name": "Women | Studio Sp rts",
+        "roas": 1.0172045440539041,
+        "spend": 973.58
+      },
+      {
+        "campaign_name": "Women | Studio Spo-ts",
+        "roas": 3.5177268102800023,
+        "spend": 904.28
+      },
+      {
+        "campaign_name": "Women-Studio S orts",
+        "roas": 2.612626033637757,
+        "spend": 926.34
+      },
+      {
+        "campaign_name": "Women_-it_&_Lift",
+        "roas": 0.663361053052875,
+        "spend": 674.61
+      },
+      {
+        "campaign_name": "Women_Fit_&_Lift",
+        "roas": 3.756772944675845,
+        "spend": 25127.18
+      },
+      {
+        "campaign_name": "en comfortmax launch",
+        "roas": 0.7809782409276044,
+        "spend": 272.53
+      },
+      {
+        "campaign_name": "me bold colors drop",
+        "roas": 1.8758749527052592,
+        "spend": 422.88
+      },
+      {
+        "campaign_name": "men bld colors drop",
+        "roas": 1.7765967483254193,
+        "spend": 317.99
+      },
+      {
+        "campaign_name": "men bo-d colors drop",
+        "roas": 2.779973418261153,
+        "spend": 398.77
+      },
+      {
+        "campaign_name": "men bold clors drop",
+        "roas": 2.0473062194638847,
+        "spend": 908.76
+      },
+      {
+        "campaign_name": "men bold colors drop",
+        "roas": 1.816835922295743,
+        "spend": 26847.95
+      },
+      {
+        "campaign_name": "men co fortmax launch",
+        "roas": 2.741519165112957,
+        "spend": 825.98
+      },
+      {
+        "campaign_name": "men premium modal",
+        "roas": 5.650231840467161,
+        "spend": 20453.72
+      },
+      {
+        "campaign_name": "men s gnature soft",
+        "roas": 1.0716519020323085,
+        "spend": 115.14
+      },
+      {
+        "campaign_name": "men sig ature soft",
+        "roas": 0.24404488483496292,
+        "spend": 609.56
+      },
+      {
+        "campaign_name": "men signa ure soft",
+        "roas": 2.441083910793718,
+        "spend": 660.94
+      },
+      {
+        "campaign_name": "men signature soft",
+        "roas": 2.028952745977584,
+        "spend": 22897.31
+      },
+      {
+        "campaign_name": "omen Summer Invisible",
+        "roas": 5.599825263513894,
+        "spend": 354.82
+      },
+      {
+        "campaign_name": "omen | Studio Sports",
+        "roas": 0.0,
+        "spend": 525.95
+      },
+      {
+        "campaign_name": "w men cotton classics",
+        "roas": 0.8703569168756299,
+        "spend": 426.71
+      },
+      {
+        "campaign_name": "wo en fit & lift",
+        "roas": 3.68006612987172,
+        "spend": 979.89
+      },
+      {
+        "campaign_name": "wo-en seamless everyday",
+        "roas": 4.7369595536959554,
+        "spend": 681.15
+      },
+      {
+        "campaign_name": "woen  Summer  Invisible",
+        "roas": 4.499652652346681,
+        "spend": 719.74
+      },
+      {
+        "campaign_name": "women  -ummer  Invisible",
+        "roas": 5.245172044613696,
+        "spend": 737.89
+      },
+      {
+        "campaign_name": "women  Summ r  Invisible",
+        "roas": 1.5380405570486195,
+        "spend": 613.95
+      },
+      {
+        "campaign_name": "women Summ-r Invisible",
+        "roas": 5.24887753522217,
+        "spend": 516.72
+      },
+      {
+        "campaign_name": "women Summer  nvisible",
+        "roas": 2.991259598104885,
+        "spend": 1346.62
+      },
+      {
+        "campaign_name": "women Summer In isible",
+        "roas": 0.3324985791418017,
+        "spend": 563.04
+      },
+      {
+        "campaign_name": "women Summer Inv-sible",
+        "roas": 0.0,
+        "spend": 323.0
+      },
+      {
+        "campaign_name": "women Summer Invi-ible",
+        "roas": 0.6638065211318195,
+        "spend": 751.71
+      },
+      {
+        "campaign_name": "women Summer Invisble",
+        "roas": 1.447872718232829,
+        "spend": 703.95
+      },
+      {
+        "campaign_name": "women Summer Invisible",
+        "roas": 5.061295982521605,
+        "spend": 74752.86
+      },
+      {
+        "campaign_name": "women c-tton classics",
+        "roas": 3.0406732117812063,
+        "spend": 413.54
+      },
+      {
+        "campaign_name": "women co ton classics",
+        "roas": 2.7867017362578865,
+        "spend": 638.73
+      },
+      {
+        "campaign_name": "women cotton clasics",
+        "roas": 1.2292114939398067,
+        "spend": 734.3
+      },
+      {
+        "campaign_name": "women fit & ift",
+        "roas": 1.7930523658421136,
+        "spend": 1140.82
+      },
+      {
+        "campaign_name": "women fit & lift",
+        "roas": 4.499109651411441,
+        "spend": 24434.25
+      },
+      {
+        "campaign_name": "women fit-& lift",
+        "roas": 1.5442960828854784,
+        "spend": 360.98
+      },
+      {
+        "campaign_name": "women s amless everyday",
+        "roas": 1.82478773267045,
+        "spend": 1335.58
+      },
+      {
+        "campaign_name": "women s-mmer invisible",
+        "roas": 1.325733447448543,
+        "spend": 712.73
+      },
+      {
+        "campaign_name": "women seamess everyday",
+        "roas": 2.294297041781031,
+        "spend": 360.69
+      },
+      {
+        "campaign_name": "women seaml-ss everyday",
+        "roas": 2.151769518050863,
+        "spend": 281.15
+      },
+      {
+        "campaign_name": "women seamless everday",
+        "roas": 2.0206856446610546,
+        "spend": 1083.36
+      },
+      {
+        "campaign_name": "women seamless everyday",
+        "roas": 5.2994618783353085,
+        "spend": 22807.11
+      },
+      {
+        "campaign_name": "women su-mer invisible",
+        "roas": 0.0,
+        "spend": 307.57
+      },
+      {
+        "campaign_name": "women summe- invisible",
+        "roas": 5.4283962823808585,
+        "spend": 252.85
+      },
+      {
+        "campaign_name": "women summer in isible",
+        "roas": 1.0455345428946274,
+        "spend": 625.02
+      },
+      {
+        "campaign_name": "women summer invisible",
+        "roas": 4.499122767804679,
+        "spend": 21698.93
+      },
+      {
+        "campaign_name": "women | studio spo ts",
+        "roas": 0.0,
+        "spend": 592.85
+      },
+      {
+        "campaign_name": "women | studio sprts",
+        "roas": 1.2389618717358106,
+        "spend": 1185.21
+      },
+      {
+        "campaign_name": "women-| studio sports",
+        "roas": 4.981783071355264,
+        "spend": 740.52
+      },
+      {
+        "campaign_name": "women_Summe _Invisible",
+        "roas": 2.407814479197116,
+        "spend": 1026.3
+      },
+      {
+        "campaign_name": "women_Summer_Inisible",
+        "roas": 0.5342683754880326,
+        "spend": 471.28
+      },
+      {
+        "campaign_name": "women_Summer_Invisi-le",
+        "roas": 0.763236485704364,
+        "spend": 431.95
+      },
+      {
+        "campaign_name": "women_Summer_Invisible",
+        "roas": 4.801681084724499,
+        "spend": 26526.92
+      },
+      {
+        "campaign_name": "womn  Summer  Invisible",
+        "roas": 3.051138962583478,
+        "spend": 327.93
+      }
+    ],
+    "expected_pattern": "ROAS decreased over time while spend remained high.",
+    "confidence_hint": "medium",
+    "evaluation": {
+      "split_date": "2025-03-17",
+      "roas_delta": {
+        "before_avg": 5.457272719935266,
+        "after_avg": 4.685630951741857,
+        "delta": -0.7716417681934091
+      },
+      "confidence_score": 0.9,
+      "status": "accepted"
+    }
+  }
+]

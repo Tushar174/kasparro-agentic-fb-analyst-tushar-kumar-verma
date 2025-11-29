@@ -1,0 +1,26 @@
+data:
+  path: "data/sample_fb_ads.csv"
+  date_column: "date"
+
+analysis:
+  roas_drop_window_days: 14
+  baseline_window_days: 14
+  low_ctr_threshold: 0.01     # 1%
+  min_spend_threshold: 50.0   # ignore tiny campaigns
+
+evaluation:
+  confidence_threshold: 0.6
+  max_eval_loops: 2
+
+logging:
+  dir: "logs"
+  level: "INFO"
+
+reports:
+  dir: "reports"
+
+random:
+  seed: 42
+
+mode:
+  use_sample: true
